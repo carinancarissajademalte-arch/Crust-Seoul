@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        Crust & Seoul | Seller Dashboard
+    </title>
+
+    <!-- Google Font -->
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Font Awesome -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    >
+
+    <!-- Seller CSS -->
+
+    <link
+        rel="stylesheet"
+        href="seller.css"
+    >
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- =========================
+         SIDEBAR
+    ========================== -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+           
+
+            <h2>
+                Crust & Seoul
+            </h2>
+
+            <span>
+                Seller Dashboard
+            </span>
+
+        </div>
+
+       
+
+            <button
+                class="menu-btn active"
+                data-page="orders"
+            >
+
+                <i class="fa-solid fa-bag-shopping"></i>
+
+                Orders
+
+            </button>
+
+            <button
+                class="menu-btn"
+                data-page="sales"
+            >
+
+                <i class="fa-solid fa-peso-sign"></i>
+
+                Sales
+
+            </button>
+
+        </nav>
+
+    </aside>
+
+    <!-- =========================
+         MAIN CONTENT
+    ========================== -->
+
+    <main class="main-content">
+
+        <!-- Top Bar -->
+
+        <header class="topbar">
+
+        
+
+            <div class="topbar-right">
+
+                <div class="date-card">
+
+                    <i class="fa-solid fa-calendar-days"></i>
+
+                    <span id="currentDate">
+
+                    </span>
+
+                </div>
+
+            </div>
+
+        </header>
+
+           
+
+            <!-- =========================
+             ORDERS PAGE
+        ========================== -->
+
+        <section
+            id="orders"
+            class="page active"
+        >
+
+            <div class="page-header">
+
+                <div>
+
+                    <h2>
+                        Orders Management
+                    </h2>
+
+                    <p>
+                        View, prepare, and complete customer orders.
+                    </p>
+
+                </div>
+
+                <div class="page-actions">
+
+                    <input
+                        type="text"
+                        id="searchOrders"
+                        placeholder="Search customer or order number..."
+                    >
+
+                    <button
+                        id="refreshOrders"
+                        class="primary-btn"
+                    >
+
+                        <i class="fa-solid fa-rotate-right"></i>
+
+                        Refresh
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Order Status Filter -->
+
+            <div class="status-filter">
+
+                <button
+                    class="status-btn active"
+                    data-status="all"
+                >
+
+                    All
+
+                </button>
+
+               
+            <!-- Orders Table -->
+
+            <div class="table-container">
+
+                <table class="orders-table">
+
+                    <thead>
+
+                        <tr>
+
+                            <th>
+                                Order #
+                            </th>
+
+                            <th>
+                                Date & Time
+                            </th>
+
+                            <th>
+                                Customer
+                            </th>
+
+                            <th>
+                                Contact
+                            </th>
+
+                            <th>
+                                Note
+                            </th>
+
+                            <th>
+                                Items
+                            </th>
+
+                            <th>
+                                Total
+                            </th>
+
+                            <th>
+                                Status
+                            </th>
+
+                            <th>
+                                Actions
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="ordersTable">
+
+                        <!--
+                            Orders from Google Sheets
+                            will automatically appear here.
+                        -->
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+                <!-- =========================
+             SALES PAGE
+        ========================== -->
+
+        <section
+            id="sales"
+            class="page"
+        >
+
+            <div class="page-header">
+
+                <div>
+
+                    <h2>
+                        Sales Report
+                    </h2>
+
+                    <p>
+                        View completed orders and daily sales.
+                    </p>
+
+                </div>
+
+                <div class="page-actions">
+
+                    <input
+                        type="date"
+                        id="salesDate"
+                    >
+
+                </div>
+
+            </div>
+
+            <!-- Sales Summary -->
+
+            <div class="sales-summary">
+
+                <div class="sales-box">
+
+                    <span>
+
+                        Total Sales
+
+                    </span>
+
+                    <h2 id="salesTotal">
+
+                        ₱0.00
+
+                    </h2>
+
+                </div>
+
+                <div class="sales-box">
+
+                    <span>
+
+                        Orders Completed
+
+                    </span>
+
+                    <h2 id="salesOrders">
+
+                        0
+
+                    </h2>
+
+                </div>
+
+                <div class="sales-box">
+
+                    <span>
+
+                        Average Order
+
+                    </span>
+
+                    <h2 id="averageOrder">
+
+                        ₱0.00
+
+                    </h2>
+
+                </div>
+
+            </div>
+
+            <!-- Sales Table -->
+
+            <div class="table-container">
+
+                <table class="sales-table">
+
+                    <thead>
+
+                        <tr>
+
+                            <th>
+                                Date
+                            </th>
+
+                            <th>
+                                Order #
+                            </th>
+
+                            <th>
+                                Customer
+                            </th>
+
+                            <th>
+                                Contact
+                            </th>
+
+                            <th>
+                                Items
+                            </th>
+
+                            <th>
+                                Total
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="salesTable">
+
+                        <!--
+                            Completed orders
+                            from Google Sheets
+                            will appear here.
+                        -->
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+                <!-- =========================
+             TOAST NOTIFICATION
+        ========================== -->
+
+        <div
+            id="toast"
+            class="toast"
+        >
+
+            <div class="toast-icon">
+
+                <i class="fa-solid fa-bell"></i>
+
+            </div>
+
+            <div class="toast-content">
+
+                <h4>
+                    New Order Received
+                </h4>
+
+                <p id="toastMessage">
+
+                    Order #CS-1001 has arrived.
+
+                </p>
+
+            </div>
+
+            <button
+                id="toastClose"
+                class="toast-close"
+            >
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+        </div>
+
+
+        <!-- =========================
+             LOADING OVERLAY
+        ========================== -->
+
+        <div
+            id="loadingOverlay"
+            class="loading-overlay"
+        >
+
+            <div class="loader-card">
+
+                <div class="loader"></div>
+
+                <h3>
+
+                    Loading Orders...
+
+                </h3>
+
+                <p>
+
+                    Please wait while we retrieve
+                    the latest orders.
+
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             AUTO REFRESH STATUS
+        ========================== -->
+
+        <div
+            class="refresh-status"
+        >
+
+            <i
+                class="fa-solid fa-arrows-rotate"
+            ></i>
+
+            <span>
+
+                Auto Refresh:
+                Every 5 Seconds
+
+            </span>
+
+        </div>
+
+
+        <!-- =========================
+             FOOTER
+        ========================== -->
+
+        <footer class="footer">
+
+            <p>
+
+                © 2026 Crust & Seoul
+
+                Seller Dashboard
+
+            </p>
+
+        </footer>
+
+    </main>
+
+</div>
+
+
+<!-- =========================
+     SELLER JAVASCRIPT
+========================= -->
+
+<script src="seller.js"></script>
+
+</body>
+
+</html>

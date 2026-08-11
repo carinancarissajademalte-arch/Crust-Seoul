@@ -1,0 +1,986 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Crust & Seoul</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- Decorative Background -->
+
+<div class="bg-leaf leaf1"></div>
+<div class="bg-leaf leaf2"></div>
+
+<div class="bg-circle circle1"></div>
+<div class="bg-circle circle2"></div>
+
+<div class="bg-wave"></div>
+
+<!-- Hero -->
+
+<section class="hero">
+
+    <h1 class="logo-text">
+    <span class="crust">CRUST</span><span class="amp">&amp;</span><span class="seoul">SEOUL</span>
+</h1>
+
+   <h1 class="tagline">
+    Taste the <span class="red">Crust</span>, Feel the <span class="green">Seoul</span>
+</h1>
+
+    <p>
+
+        Korean-inspired comfort food made fresh,
+        packed with flavor, and delivered with care.
+
+    </p>
+
+</section>
+
+<!-- MENU -->
+
+<section class="menu">
+
+<h2>
+
+Our Menu
+
+</h2>
+
+<!-- =========================================
+     BULGOGI RICE BOWL
+========================================= -->
+
+<div class="food-card">
+
+    <div class="food-image">
+
+       <img
+    src="../images/bulgogi.jpg"
+    alt="Bulgogi Rice Bowl">
+
+       
+
+    </div>
+
+    <div class="food-content">
+
+        <div class="food-title">
+
+            <h3>
+
+                Bulgogi Rice Bowl
+
+            </h3>
+
+            <div class="price">
+
+                ₱65 
+
+            </div>
+
+        </div>
+
+
+        <p>
+
+            Made with tender pork strips marinated in arich sweet and savory soy-garlic sauce. Served over warm, fluffy rice.
+
+        </p>
+
+        <div class="quantity-container">
+
+            <label>
+
+                Quantity
+
+            </label>
+
+            <div class="quantity">
+
+                <button class="minus">
+
+                    −
+
+                </button>
+
+                <input
+                    type="number"
+                    class="qty"
+                    value="1"
+                    min="1">
+
+                <button class="plus">
+
+                    +
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <button
+            class="addCart"
+            data-name="Bulgogi Rice Bowl"
+            data-price="65">
+
+            <i class="fa-solid fa-cart-shopping"></i>
+
+            Add to Order
+
+        </button>
+
+    </div>
+
+</div>
+
+<!-- =========================================
+     SPINACH PIE
+========================================= -->
+
+<div class="food-card">
+
+    <div class="food-image">
+
+       <img src="../images/pie.jpg" alt="Spinach Pie">
+        
+
+    </div>
+
+    <div class="food-content">
+
+        <div class="food-title">
+
+            <h3>
+
+                Spinach Pie
+
+            </h3>
+
+            <div class="price">
+
+                ₱30
+
+            </div>
+
+        </div>
+
+       
+
+        <p>
+
+            Filled with a rich and creamy mixture of spinach and cheese wrapped in a crispy, golden crust.
+
+        </p>
+
+        <div class="quantity-container">
+
+            <label>
+
+                Quantity
+
+            </label>
+
+            <div class="quantity">
+
+                <button class="minus">
+
+                    −
+
+                </button>
+
+                <input
+                    type="number"
+                    class="qty"
+                    value="1"
+                    min="1">
+
+                <button class="plus">
+
+                    +
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+       
+        <button
+            class="addCart"
+            data-name="Spinach Pie"
+            data-price="30">
+
+            <i class="fa-solid fa-cart-shopping"></i>
+
+            Add to Order
+
+        </button>
+
+    </div>
+
+</div>
+
+<!-- =========================================
+     BLUE LEMONADE
+========================================= -->
+
+<div class="food-card drink-card">
+
+    <div class="food-image">
+
+<img src="../images/lemonade.jpg" alt="Blue Lemonade">
+
+        
+
+    </div>
+
+
+    <div class="food-content">
+
+        <div class="food-title">
+
+            <h3>
+
+                Blue Lemonade
+
+            </h3>
+
+        </div>
+
+
+      
+
+        <p>
+
+           Made with the perfect mix of tangy lemon and sweet blue syrup.
+
+        </p>
+
+
+        <!-- SIZE -->
+
+        <div class="size-section">
+
+            <label>
+
+                Choose Size
+
+            </label>
+
+
+            <div class="size-selector">
+
+
+                <!-- REGULAR -->
+
+                <button
+
+                    type="button"
+
+                    class="size-btn active"
+
+                    data-size="Regular"
+
+                    data-price="10">
+
+                    <span class="size-name">
+
+                        Regular
+
+                    </span>
+
+                    <span class="size-price">
+
+                        ₱10
+
+                    </span>
+
+                </button>
+
+
+                <!-- LARGE -->
+
+                <button
+
+                    type="button"
+
+                    class="size-btn"
+
+                    data-size="Large"
+
+                    data-price="20">
+
+                    <span class="size-name">
+
+                        Large
+
+                    </span>
+
+                    <span class="size-price">
+
+                        ₱20
+
+                    </span>
+
+                </button>
+
+
+            </div>
+
+        </div>
+
+
+        <!-- SELECTED PRICE -->
+
+        <div class="selected-price">
+
+            ₱<span class="drink-price">
+
+                10
+
+            </span>
+
+        </div>
+
+
+        <!-- QUANTITY -->
+
+        <div class="quantity-container">
+
+            <label>
+
+                Quantity
+
+            </label>
+
+
+            <div class="quantity">
+
+                <button class="minus">
+
+                    −
+
+                </button>
+
+
+                <input
+
+                    type="number"
+
+                    class="qty"
+
+                    value="1"
+
+                    min="1">
+
+
+                <button class="plus">
+
+                    +
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+        
+
+        <!-- ADD TO ORDER -->
+
+        <button
+
+            class="addCart drink"
+
+            data-name="Blue Lemonade"
+
+            data-price="10">
+
+            <i class="fa-solid fa-cart-shopping"></i>
+
+            Add to Order
+
+        </button>
+
+    </div>
+
+</div>
+
+</section>
+
+<!-- =========================================
+     FLOATING CART BUTTON
+========================================= -->
+
+<button
+
+    id="cartButton"
+
+    aria-label="Open shopping cart">
+
+    <i class="fa-solid fa-bag-shopping"></i>
+
+    <div class="cart-button-info">
+
+        <span id="cartItemCount">
+
+            0 items
+
+        </span>
+
+        <strong>
+
+            ₱<span id="cartTotal">
+
+                0
+
+            </span>
+
+        </strong>
+
+    </div>
+
+    <span id="cartBadge">
+
+        0
+
+    </span>
+
+</button>
+
+<!-- =========================================
+     CART DRAWER
+========================================= -->
+
+<div id="cartOverlay"></div>
+
+<div id="cartDrawer">
+
+    <!-- CART HEADER -->
+
+    <div class="cart-header">
+
+        <div>
+
+            <span class="cart-label">
+
+                YOUR ORDER
+
+            </span>
+
+            <h2>
+
+                My Cart
+
+            </h2>
+
+        </div>
+
+
+        <button
+
+            id="closeCart"
+
+            aria-label="Close cart">
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+    </div>
+
+
+    <!-- CART ITEMS -->
+
+    <div id="cartItems">
+
+        <div class="empty-cart">
+
+            <i class="fa-solid fa-bag-shopping"></i>
+
+            <h3>
+
+                Your cart is empty
+
+            </h3>
+
+            <p>
+
+                Add something delicious
+                from our menu.
+
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- CART FOOTER -->
+
+    <div class="cart-footer">
+
+        <div class="total-row">
+
+            <span>
+
+                Total
+
+            </span>
+
+            <strong>
+
+                ₱<span id="cartGrandTotal">
+
+                    0
+
+                </span>
+
+            </strong>
+
+        </div>
+
+
+        <button
+
+            id="checkoutButton"
+
+            disabled>
+
+            Proceed to Checkout
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+        </button>
+
+    </div>
+
+</div>
+
+<!-- =========================================
+     CHECKOUT MODAL
+========================================= -->
+
+<div id="checkoutModal">
+
+    <div class="checkout-box">
+
+        <!-- CHECKOUT HEADER -->
+
+        <div class="checkout-header">
+
+            <div>
+
+                <span class="checkout-label">
+
+                    ALMOST THERE!
+
+                </span>
+
+                <h2>
+
+                    Delivery Details
+
+                </h2>
+
+            </div>
+
+            <button
+
+                id="closeCheckout"
+
+                type="button"
+
+                aria-label="Close checkout">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+        </div>
+
+<form id="checkoutForm">
+
+   <!-- =========================================
+     PICK-UP DETAILS
+========================================= -->
+
+<div class="checkout-section">
+
+    <h3>
+
+        <i class="fa-solid fa-store"></i>
+
+        Pick-up Details
+
+    </h3>
+
+    <p class="pickup-note">
+
+        <i class="fa-solid fa-circle-info"></i>
+
+        All orders are for <strong>pick-up at the Crust & Seoul stall only.</strong>
+        Please wait for our confirmation before claiming your order.
+
+    </p>
+
+</div>
+
+
+<!-- FULL NAME -->
+
+<div class="form-group">
+
+    <label for="customerName">
+
+        <i class="fa-solid fa-user"></i>
+
+        Full Name
+
+    </label>
+
+    <input
+        type="text"
+        id="customerName"
+        placeholder="Enter your full name"
+        required>
+
+</div>
+
+
+<!-- CONTACT DETAILS -->
+
+<div class="form-group">
+
+    <label for="contactDetails">
+
+        <i class="fa-brands fa-facebook-messenger"></i>
+
+        Messenger/Facebook Link
+
+    </label>
+
+    <input
+        type="text"
+        id="contactDetails"
+        placeholder="Messenger name, Facebook profile, or phone number"
+        required>
+
+    <small class="form-hint">
+
+        We'll only use this to contact you regarding your order if needed.
+
+    </small>
+
+</div>
+
+
+<!-- NOTE -->
+
+<div class="form-group">
+
+    <label for="deliveryNote">
+
+        <i class="fa-solid fa-note-sticky"></i>
+
+        Note for Seller
+
+        <span>(Optional)</span>
+
+    </label>
+
+    <textarea
+        id="deliveryNote"
+        placeholder="Example: No onions, extra sauce, etc."></textarea>
+
+</div>
+
+           
+
+
+            <!-- ORDER SUMMARY -->
+
+            <div class="checkout-summary">
+
+                <div class="summary-header">
+
+                    <h3>
+
+                        Order Summary
+
+                    </h3>
+
+                    <button
+
+                        type="button"
+
+                        id="backToCart">
+
+                        Edit Order
+
+                    </button>
+
+                </div>
+
+
+                <div id="checkoutItems">
+
+                    <!-- JavaScript will insert
+                         order items here -->
+
+                </div>
+
+
+                <div class="summary-total">
+
+                    <span>
+
+                        Total
+
+                    </span>
+
+                    <strong>
+
+                        ₱<span id="checkoutTotal">
+
+                            0
+
+                        </span>
+
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <!-- PLACE ORDER -->
+
+            <button
+
+                type="submit"
+
+                id="placeOrderButton">
+
+                <span>
+
+                    Place Order
+
+                </span>
+
+                <strong>
+
+                    ₱<span id="placeOrderTotal">
+
+                        0
+
+                    </span>
+
+                </strong>
+
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+<!-- =========================================
+     ORDER SUCCESS
+========================================= -->
+
+<div id="successModal">
+
+    <div class="success-box">
+
+        <div class="success-icon">
+
+            <i class="fa-solid fa-check"></i>
+
+        </div>
+
+        <span class="success-label">
+
+            ORDER RECEIVED
+
+        </span>
+
+        <h2>
+
+            Thank You!
+
+        </h2>
+
+        <p>
+
+            Your order has been successfully
+            received by Crust & Seoul.
+
+        </p>
+
+
+        <!-- ORDER NUMBER -->
+
+        <div class="order-number">
+
+            <span>
+
+                Order Number
+
+            </span>
+
+            <strong id="orderNumber">
+
+                CS-0000
+
+            </strong>
+
+        </div>
+
+
+        <!-- PREPARATION STATUS -->
+
+        <div class="order-status">
+
+            <div class="status-icon">
+
+                <i class="fa-solid fa-kitchen-set"></i>
+
+            </div>
+
+            <div>
+
+                <strong>
+
+                    We're preparing your order
+
+                </strong>
+
+                <span>
+
+                    Please keep your phone available
+                    for delivery updates.
+
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <!-- DONE BUTTON -->
+
+        <button
+
+            id="doneButton">
+
+            Done
+
+        </button>
+
+    </div>
+
+</div>
+<!-- =========================================
+     CONFIRM ORDER MODAL
+========================================= -->
+
+<div id="confirmModal">
+
+    <div class="confirm-box">
+
+        <!-- CONFIRM ICON -->
+        <div class="confirm-icon">
+            <i class="fa-solid fa-bag-shopping"></i>
+        </div>
+
+        <!-- TITLE -->
+        <h2>
+            Confirm Your Order
+        </h2>
+
+        <!-- DESCRIPTION -->
+        <p>
+            Please make sure your order details are correct.
+        </p>
+
+        <!-- PICK-UP REMINDER -->
+        <div class="confirm-reminder">
+
+            <i class="fa-solid fa-store"></i>
+
+            <div>
+
+                <strong>
+                    Pick-up Only
+                </strong>
+
+                <span>
+                    Orders can only be claimed at the
+                    <strong>
+                        Crust &amp; Seoul Stall.
+                    </strong>
+                </span>
+
+            </div>
+
+        </div>
+
+        <!-- BUTTONS -->
+        <div class="confirm-buttons">
+
+            <button
+                type="button"
+                id="cancelConfirm"
+            >
+                Cancel
+            </button>
+
+            <button
+                type="button"
+                id="confirmOrder"
+            >
+                Confirm Order
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+<!-- =========================================
+     JAVASCRIPT
+========================================= -->
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

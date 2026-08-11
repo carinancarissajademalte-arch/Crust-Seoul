@@ -1,0 +1,3207 @@
+/* =========================================
+   CRUST & SEOUL
+   MAIN STYLESHEET
+========================================= */
+
+
+/* =========================================
+   1. ROOT COLORS
+========================================= */
+
+:root {
+
+    --beige: #F8F1E7;
+
+    --beige-dark: #EBDDCB;
+
+    --crimson: #9B1C31;
+
+    --crimson-dark: #781426;
+
+    --sage: #6C8A4D;
+
+    --sage-light: #DCE7D2;
+
+    --blue: #4B9FD8;
+
+    --blue-light: #DCEFFF;
+
+    --gold: #D5A23A;
+
+    --white: #FFFFFF;
+
+    --black: #2F2A26;
+
+    --gray: #77716B;
+
+    --light-gray: #F3F0EC;
+
+    --border: #E7DED3;
+
+    --shadow:
+        0 10px 30px rgba(91, 66, 45, 0.10);
+
+    --shadow-hover:
+        0 15px 35px rgba(91, 66, 45, 0.16);
+
+}
+
+
+/* =========================================
+   2. RESET
+========================================= */
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+
+html {
+
+    scroll-behavior: smooth;
+
+}
+
+
+body {
+
+    font-family:
+        'Poppins',
+        sans-serif;
+
+    background:
+
+        radial-gradient(
+            circle at 10% 15%,
+            rgba(108, 138, 77, 0.08)
+            0 60px,
+            transparent 61px
+        ),
+
+        radial-gradient(
+            circle at 90% 35%,
+            rgba(155, 28, 49, 0.06)
+            0 80px,
+            transparent 81px
+        ),
+
+        var(--beige);
+
+    color: var(--black);
+
+    min-height: 100vh;
+
+    overflow-x: hidden;
+
+    padding-bottom: 120px;
+
+}
+
+
+/* =========================================
+   3. REMOVE DEFAULT STYLES
+========================================= */
+
+button,
+input,
+textarea {
+
+    font-family:
+        'Poppins',
+        sans-serif;
+
+}
+
+
+button {
+
+    cursor: pointer;
+
+}
+
+
+img {
+
+    display: block;
+
+    max-width: 100%;
+
+}
+
+
+/* =========================================
+   4. DECORATIVE BACKGROUND
+========================================= */
+
+.bg-leaf {
+
+    position: fixed;
+
+    width: 120px;
+
+    height: 120px;
+
+    border-radius:
+        100% 0 100% 0;
+
+    opacity: 0.06;
+
+    pointer-events: none;
+
+    z-index: -1;
+
+}
+
+
+.leaf1 {
+
+    background: var(--sage);
+
+    top: 120px;
+
+    left: -50px;
+
+    transform:
+        rotate(35deg);
+
+}
+
+
+.leaf2 {
+
+    background: var(--sage);
+
+    right: -50px;
+
+    top: 550px;
+
+    transform:
+        rotate(-45deg);
+
+}
+
+
+/* =========================================
+   DECORATIVE CIRCLES
+========================================= */
+
+.bg-circle {
+
+    position: fixed;
+
+    border-radius: 50%;
+
+    pointer-events: none;
+
+    z-index: -1;
+
+}
+
+
+.circle1 {
+
+    width: 180px;
+
+    height: 180px;
+
+    background:
+        rgba(75, 159, 216, 0.05);
+
+    right: -90px;
+
+    top: 250px;
+
+}
+
+
+.circle2 {
+
+    width: 140px;
+
+    height: 140px;
+
+    background:
+        rgba(213, 162, 58, 0.06);
+
+    left: -70px;
+
+    bottom: 180px;
+
+}
+
+
+/* =========================================
+   5. HERO
+========================================= */
+
+.hero {
+
+    position: relative;
+
+    text-align: center;
+
+    padding:
+
+        45px
+        25px
+        65px;
+
+    overflow: hidden;
+
+}
+
+
+/* Decorative top line */
+
+.hero::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 20px;
+
+    left: 50%;
+
+    transform:
+        translateX(-50%);
+
+    width: 70px;
+
+    height: 4px;
+
+    border-radius: 20px;
+
+    background:
+        var(--crimson);
+
+}
+
+
+/* Decorative bottom wave */
+
+.hero::after {
+
+    content: "";
+
+    position: absolute;
+
+    bottom: -35px;
+
+    left: -5%;
+
+    width: 110%;
+
+    height: 70px;
+
+    background:
+        var(--white);
+
+    border-radius:
+        50% 50% 0 0;
+
+}
+
+
+/* =========================================
+   6. LOGO
+========================================= */
+
+.logo {
+
+    width: 145px;
+
+    height: auto;
+
+    margin:
+
+        15px
+        auto
+        20px;
+
+    object-fit: contain;
+
+}
+
+/* =========================================
+   TEXT LOGO
+========================================= */
+
+.logo-text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: 15px auto 20px;
+
+    font-family: 'Arial Black', Arial, sans-serif;
+    font-size: 45px;
+    font-weight: 900;
+
+    letter-spacing: 3px;
+    line-height: 1;
+    
+
+    white-space: nowrap;
+}
+
+.logo-text .crust {
+    color: #8B1E0E;
+}
+
+.logo-text .amp {
+    color: #C9A66B;
+    margin: 0 2px;
+}
+
+.logo-text .seoul {
+    color: #65752A;
+}
+
+.tagline {
+    font-size: 20px !important;
+    max-width: 500px;
+    margin: 0 auto 15px;
+    line-height: 1.5;
+    font-weight: 700;
+    letter-spacing: -0.2px;
+        word-spacing: 3px;
+
+}
+/* =========================================
+   7. HERO TITLE
+========================================= */
+
+.hero h1 {
+
+    max-width: 500px;
+
+    margin:
+
+        0
+        auto
+        15px;
+
+    font-size: 30px;
+
+    line-height: 1.35;
+
+    font-weight: 700;
+
+    letter-spacing: -0.5px;
+
+}
+
+
+.red {
+
+    color:
+        var(--crimson);
+
+}
+
+
+.green {
+
+    color:
+        var(--sage);
+
+}
+
+
+/* =========================================
+   8. HERO DESCRIPTION
+========================================= */
+
+.hero p {
+
+    max-width: 390px;
+
+    margin:
+        0 auto;
+
+    color:
+        var(--gray);
+
+    font-size: 14px;
+
+    line-height: 1.8;
+
+}
+
+
+/* =========================================
+   9. MENU SECTION
+========================================= */
+
+.menu {
+
+    position: relative;
+
+    max-width: 600px;
+
+    margin:
+        0 auto;
+
+    padding:
+
+        10px
+        20px
+        40px;
+
+}
+
+
+.menu h2 {
+
+    position: relative;
+
+    text-align: center;
+
+    color:
+        var(--crimson);
+
+    font-size: 27px;
+
+    font-weight: 700;
+
+    margin-bottom: 30px;
+
+}
+
+
+/* Small decorative line */
+
+.menu h2::after {
+
+    content: "";
+
+    display: block;
+
+    width: 45px;
+
+    height: 4px;
+
+    margin:
+
+        10px
+        auto
+        0;
+
+    border-radius: 10px;
+
+    background:
+        var(--sage);
+
+}
+
+
+/* =========================================
+   10. FOOD CARD
+========================================= */
+
+.food-card {
+
+    position: relative;
+
+    background:
+        var(--white);
+
+    border-radius: 24px;
+
+    overflow: hidden;
+
+    margin-bottom: 25px;
+
+    box-shadow:
+        var(--shadow);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+
+}
+
+
+.food-card:hover {
+
+    transform:
+        translateY(-3px);
+
+    box-shadow:
+        var(--shadow-hover);
+
+}
+
+
+/* =========================================
+   11. FOOD IMAGE
+========================================= */
+
+.food-image {
+
+    position: relative;
+
+    width: 100%;
+
+    height: 230px;
+
+    overflow: hidden;
+
+}
+
+
+.food-image img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    transition:
+        transform 0.4s ease;
+
+}
+
+
+.food-card:hover
+.food-image img {
+
+    transform:
+        scale(1.04);
+
+}
+
+
+/* =========================================
+   12. PRODUCT BADGE
+========================================= */
+
+.badge {
+
+    position: absolute;
+
+    top: 15px;
+
+    left: 15px;
+
+    padding:
+
+        7px
+        13px;
+
+    border-radius: 30px;
+
+    background:
+        var(--crimson);
+
+    color:
+        var(--white);
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+    box-shadow:
+        0 4px 12px
+        rgba(0,0,0,0.15);
+
+}
+
+
+.badge.chef {
+
+    background:
+        var(--sage);
+
+}
+
+
+.badge.refreshing {
+
+    background:
+        var(--blue);
+
+}
+
+
+/* =========================================
+   13. FOOD CONTENT
+========================================= */
+
+.food-content {
+
+    padding: 20px;
+
+}
+
+
+.food-title {
+
+    display: flex;
+
+    justify-content:
+        space-between;
+
+    align-items:
+        flex-start;
+
+    gap: 15px;
+
+    margin-bottom: 7px;
+
+}
+
+
+.food-title h3 {
+
+    font-size: 21px;
+
+    line-height: 1.35;
+
+    font-weight: 700;
+
+}
+
+
+.price {
+
+    color:
+        var(--crimson);
+
+    font-size: 20px;
+
+    font-weight: 700;
+
+    white-space: nowrap;
+
+}
+
+
+/* =========================================
+   14. RATING
+========================================= */
+
+.rating {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    margin-bottom: 12px;
+
+    color:
+        var(--gold);
+
+    font-size: 13px;
+
+}
+
+
+.rating span {
+
+    color:
+        var(--gray);
+
+    font-size: 11px;
+
+}
+
+
+/* =========================================
+   15. DESCRIPTION
+========================================= */
+
+.food-content > p {
+
+    color:
+        var(--gray);
+
+    font-size: 13px;
+
+    line-height: 1.7;
+
+    margin-bottom: 20px;
+
+}
+
+
+/* =========================================
+   16. QUANTITY
+========================================= */
+
+.quantity-container {
+
+    display: flex;
+
+    justify-content:
+        space-between;
+
+    align-items: center;
+
+    margin-bottom: 15px;
+
+}
+
+
+.quantity-container label {
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    color:
+        var(--black);
+
+}
+
+
+.quantity {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+}
+
+
+.quantity button {
+
+    width: 35px;
+
+    height: 35px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background:
+        var(--sage-light);
+
+    color:
+        var(--sage);
+
+    font-size: 19px;
+
+    font-weight: 600;
+
+    transition:
+        0.2s ease;
+
+}
+
+
+.quantity button:hover {
+
+    background:
+        var(--sage);
+
+    color:
+        var(--white);
+
+}
+
+
+.quantity input {
+
+    width: 42px;
+
+    height: 35px;
+
+    border:
+
+        1px solid
+        var(--border);
+
+    border-radius: 9px;
+
+    background:
+        var(--light-gray);
+
+    text-align: center;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    outline: none;
+
+}
+
+
+/* Remove number arrows */
+
+.quantity input::-webkit-inner-spin-button,
+.quantity input::-webkit-outer-spin-button {
+
+    -webkit-appearance:
+        none;
+
+    margin: 0;
+
+}
+
+
+.quantity input {
+
+    appearance:
+        textfield;
+
+}
+
+
+
+/* =========================================
+   19. ADD TO ORDER BUTTON
+========================================= */
+
+.addCart {
+
+    width: 100%;
+
+    border: none;
+
+    border-radius: 14px;
+
+    padding:
+
+        14px
+        18px;
+
+    background:
+        var(--crimson);
+
+    color:
+        var(--white);
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content:
+        center;
+
+    gap: 9px;
+
+    transition:
+        background 0.25s ease,
+        transform 0.2s ease;
+
+}
+
+
+.addCart:hover {
+
+    background:
+        var(--crimson-dark);
+
+}
+
+
+.addCart:active {
+
+    transform:
+        scale(0.97);
+
+}
+
+
+/* =========================================
+   20. DRINK SIZE SECTION
+========================================= */
+
+.size-section {
+
+    margin-bottom: 10px;
+
+}
+
+
+.size-section > label {
+
+    display: block;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    margin-bottom: 10px;
+
+}
+
+
+/* =========================================
+   21. SIZE SELECTOR
+========================================= */
+
+.size-selector {
+
+    display: grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    gap: 10px;
+
+}
+
+
+.size-btn {
+
+    border:
+
+        2px solid
+        var(--border);
+
+    border-radius: 14px;
+
+    background:
+        var(--white);
+
+    padding:
+
+        11px
+        10px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 2px;
+
+    transition:
+        0.25s ease;
+
+}
+
+
+.size-name {
+
+    color:
+        var(--black);
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+}
+
+
+.size-price {
+
+    color:
+        var(--gray);
+
+    font-size: 12px;
+
+}
+
+
+.size-btn.active {
+
+    border-color:
+        var(--blue);
+
+    background:
+        var(--blue-light);
+
+}
+
+
+.size-btn.active
+.size-name {
+
+    color:
+        #2676AA;
+
+}
+
+
+.size-btn.active
+.size-price {
+
+    color:
+        #2676AA;
+
+    font-weight: 600;
+
+}
+
+
+.size-btn:hover {
+
+    border-color:
+        var(--blue);
+
+}
+
+
+/* =========================================
+   22. SELECTED DRINK PRICE
+========================================= */
+
+.selected-price {
+
+    color:
+        var(--crimson);
+
+    font-size: 22px;
+
+    font-weight: 700;
+
+    margin:
+
+        12px
+        0
+        18px;
+
+}
+
+
+/* =========================================
+   23. GENERAL BUTTON PRESS
+========================================= */
+
+button:active {
+
+    transform:
+        scale(0.97);
+
+}
+
+/* =========================================
+   24. FLOATING CART BUTTON
+========================================= */
+
+#cartButton {
+
+    position: fixed;
+
+    right: 18px;
+
+    bottom: 20px;
+
+    z-index: 900;
+
+    min-width: 150px;
+
+    height: 58px;
+
+    padding: 8px 16px;
+
+    border: none;
+
+    border-radius: 18px;
+
+    background:
+        var(--crimson);
+
+    color:
+        var(--white);
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    box-shadow:
+        0 8px 25px
+        rgba(91, 30, 40, 0.30);
+
+    transition:
+        0.25s ease;
+
+}
+
+
+/* Cart icon */
+
+#cartButton > i {
+
+    width: 36px;
+
+    height: 36px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background:
+        rgba(255,255,255,0.15);
+
+    font-size: 17px;
+
+}
+
+
+/* Cart information */
+
+.cart-button-info {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    line-height: 1.3;
+
+}
+
+
+#cartButton #cartItemCount {
+
+    font-size: 10px;
+
+    opacity: 0.85;
+
+}
+
+
+#cartButton #cartTotal {
+
+    font-size: 15px;
+
+    font-weight: 700;
+
+}
+
+
+/* Cart badge */
+
+#cartBadge {
+
+    position: absolute;
+
+    top: -7px;
+
+    right: -6px;
+
+    width: 23px;
+
+    height: 23px;
+
+    border-radius: 50%;
+
+    background:
+        var(--sage);
+
+    color:
+        var(--white);
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    border:
+        2px solid
+        var(--white);
+
+}
+
+
+#cartButton:hover {
+
+    background:
+        var(--crimson-dark);
+
+    transform:
+        translateY(-3px);
+
+}
+
+
+/* =========================================
+   25. CART OVERLAY
+========================================= */
+
+#cartOverlay {
+
+    position: fixed;
+
+    inset: 0;
+
+    background:
+        rgba(40, 30, 25, 0.45);
+
+    z-index: 950;
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    transition:
+        opacity 0.3s ease,
+        visibility 0.3s ease;
+
+}
+
+
+#cartOverlay.active {
+
+    opacity: 1;
+
+    visibility: visible;
+
+}
+
+
+/* =========================================
+   26. CART DRAWER
+========================================= */
+
+#cartDrawer {
+
+    position: fixed;
+
+    left: 50%;
+
+    bottom: 0;
+
+    width: 100%;
+
+    max-width: 600px;
+
+    height: 85vh;
+
+    background:
+        var(--white);
+
+    border-radius:
+        26px
+        26px
+        0
+        0;
+
+    z-index: 1000;
+
+    transform:
+        translate(-50%, 100%);
+
+    transition:
+        transform 0.35s
+        cubic-bezier(.22,.61,.36,1);
+
+    display: flex;
+
+    flex-direction: column;
+
+    box-shadow:
+        0 -10px 40px
+        rgba(50, 35, 25, 0.20);
+
+}
+
+
+#cartDrawer.active {
+
+    transform:
+        translate(-50%, 0);
+
+}
+
+
+/* =========================================
+   27. CART HEADER
+========================================= */
+
+.cart-header {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content:
+        space-between;
+
+    padding:
+
+        22px
+        22px
+        18px;
+
+    border-bottom:
+        1px solid
+        var(--border);
+
+}
+
+
+.cart-label {
+
+    display: block;
+
+    color:
+        var(--sage);
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    letter-spacing: 1.5px;
+
+    margin-bottom: 3px;
+
+}
+
+
+.cart-header h2 {
+
+    color:
+        var(--black);
+
+    font-size: 24px;
+
+}
+
+
+#closeCart {
+
+    width: 40px;
+
+    height: 40px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background:
+        var(--light-gray);
+
+    color:
+        var(--black);
+
+    font-size: 17px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    transition:
+        0.2s ease;
+
+}
+
+
+#closeCart:hover {
+
+    background:
+        var(--crimson);
+
+    color:
+        var(--white);
+
+}
+
+
+/* =========================================
+   28. CART ITEMS CONTAINER
+========================================= */
+
+#cartItems {
+
+    flex: 1;
+
+    overflow-y: auto;
+
+    padding:
+        15px
+        20px
+        25px;
+
+}
+
+
+/* =========================================
+   29. CART ITEM
+========================================= */
+
+.cart-item {
+
+    position: relative;
+
+    padding:
+        16px
+        0;
+
+    border-bottom:
+        1px solid
+        var(--border);
+
+}
+
+
+.cart-item:last-child {
+
+    border-bottom:
+        none;
+
+}
+
+
+.cart-item-top {
+
+    display: flex;
+
+    justify-content:
+        space-between;
+
+    align-items:
+        flex-start;
+
+    gap: 15px;
+
+}
+
+
+.cart-item-info {
+
+    flex: 1;
+
+}
+
+
+.cart-item-info h4 {
+
+    color:
+        var(--black);
+
+    font-size: 15px;
+
+    margin-bottom: 4px;
+
+}
+
+
+.cart-item-info p {
+
+    color:
+        var(--gray);
+
+    font-size: 12px;
+
+    line-height: 1.6;
+
+}
+
+
+.cart-item-price {
+
+    color:
+        var(--crimson);
+
+    font-size: 15px;
+
+    font-weight: 700;
+
+    white-space: nowrap;
+
+}
+
+
+/* =========================================
+   30. CART ITEM NOTE
+========================================= */
+
+.cart-item-note {
+
+    margin-top: 8px;
+
+    padding:
+        8px
+        10px;
+
+    border-radius: 9px;
+
+    background:
+        var(--sage-light);
+
+    color:
+        var(--sage);
+
+    font-size: 11px;
+
+    line-height: 1.5;
+
+}
+
+
+.cart-item-note i {
+
+    margin-right: 4px;
+
+}
+
+
+/* =========================================
+   31. CART ITEM BOTTOM
+========================================= */
+
+.cart-item-bottom {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content:
+        space-between;
+
+    margin-top: 12px;
+
+}
+
+
+/* =========================================
+   32. CART QUANTITY
+========================================= */
+
+.cart-quantity {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+}
+
+
+.cart-quantity button {
+
+    width: 28px;
+
+    height: 28px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background:
+        var(--sage-light);
+
+    color:
+        var(--sage);
+
+    font-size: 15px;
+
+    font-weight: 700;
+
+}
+
+
+.cart-quantity span {
+
+    min-width: 20px;
+
+    text-align: center;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+}
+
+
+/* =========================================
+   33. REMOVE ITEM
+========================================= */
+
+.removeBtn {
+
+    border: none;
+
+    background:
+        transparent;
+
+    color:
+        #B04A4A;
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+}
+
+
+.removeBtn i {
+
+    margin-right: 4px;
+
+}
+
+
+/* =========================================
+   34. EMPTY CART
+========================================= */
+
+.empty-cart {
+
+    min-height: 300px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 30px;
+
+}
+
+
+.empty-cart > i {
+
+    width: 70px;
+
+    height: 70px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background:
+        var(--sage-light);
+
+    color:
+        var(--sage);
+
+    font-size: 27px;
+
+    margin-bottom: 18px;
+
+}
+
+
+.empty-cart h3 {
+
+    color:
+        var(--black);
+
+    font-size: 18px;
+
+    margin-bottom: 7px;
+
+}
+
+
+.empty-cart p {
+
+    color:
+        var(--gray);
+
+    font-size: 12px;
+
+    line-height: 1.6;
+
+}
+
+
+/* =========================================
+   35. CART FOOTER
+========================================= */
+
+.cart-footer {
+
+    padding:
+
+        18px
+        20px
+        22px;
+
+    background:
+        var(--white);
+
+    border-top:
+        1px solid
+        var(--border);
+
+    box-shadow:
+        0 -5px 20px
+        rgba(50, 35, 25, 0.05);
+
+}
+
+
+/* =========================================
+   36. TOTAL ROW
+========================================= */
+
+.total-row {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content:
+        space-between;
+
+    margin-bottom: 14px;
+
+}
+
+
+.total-row span {
+
+    color:
+        var(--gray);
+
+    font-size: 14px;
+
+}
+
+
+.total-row strong {
+
+    color:
+        var(--crimson);
+
+    font-size: 24px;
+
+}
+
+
+/* =========================================
+   37. CHECKOUT BUTTON
+========================================= */
+
+#checkoutButton {
+
+    width: 100%;
+
+    min-height: 52px;
+
+    border: none;
+
+    border-radius: 14px;
+
+    background:
+        var(--sage);
+
+    color:
+        var(--white);
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    transition:
+        0.25s ease;
+
+}
+
+
+#checkoutButton:hover:not(:disabled) {
+
+    background:
+        #58743F;
+
+}
+
+
+#checkoutButton:disabled {
+
+    background:
+        #D6D2CD;
+
+    color:
+        #999;
+
+    cursor:
+        not-allowed;
+
+}
+
+
+#checkoutButton i {
+
+    font-size: 13px;
+
+}
+
+
+/* =========================================
+   38. CART SCROLLBAR
+========================================= */
+
+#cartItems::-webkit-scrollbar {
+
+    width: 5px;
+
+}
+
+
+#cartItems::-webkit-scrollbar-track {
+
+    background:
+        transparent;
+
+}
+
+
+#cartItems::-webkit-scrollbar-thumb {
+
+    background:
+        var(--border);
+
+    border-radius: 10px;
+
+}
+
+
+/* =========================================
+   39. CART ANIMATION
+========================================= */
+
+@keyframes cartBounce {
+
+    0% {
+
+        transform:
+            scale(1);
+
+    }
+
+    40% {
+
+        transform:
+            scale(1.08);
+
+    }
+
+    100% {
+
+        transform:
+            scale(1);
+
+    }
+
+}
+
+
+#cartButton.bounce {
+
+    animation:
+        cartBounce 0.4s ease;
+
+}
+
+/* =========================================
+   40. CHECKOUT MODAL BACKGROUND
+========================================= */
+
+#checkoutModal {
+
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 1100;
+
+    background:
+        rgba(40, 30, 25, 0.50);
+
+    display: flex;
+
+    align-items: flex-end;
+
+    justify-content: center;
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    transition:
+        opacity 0.3s ease,
+        visibility 0.3s ease;
+
+}
+
+
+#checkoutModal.active {
+
+    opacity: 1;
+
+    visibility: visible;
+
+}
+
+
+/* =========================================
+   41. CHECKOUT BOX
+========================================= */
+
+.checkout-box {
+
+    width: 100%;
+
+    max-width: 600px;
+
+    max-height: 85vh;
+
+    background:
+        var(--white);
+
+    border-radius:
+        26px
+        26px
+        0
+        0;
+
+    overflow-y: auto;
+
+    transform:
+        translateY(100%);
+
+    transition:
+        transform 0.35s
+        cubic-bezier(.22,.61,.36,1);
+
+}
+
+
+#checkoutModal.active
+.checkout-box {
+
+    transform:
+        translateY(0);
+
+}
+
+
+/* =========================================
+   42. CHECKOUT HEADER
+========================================= */
+
+.checkout-header {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    justify-content:
+        space-between;
+
+    padding:
+
+        18px
+        16px
+        14px;
+
+    border-bottom:
+        1px solid
+        var(--border);
+
+}
+
+
+.checkout-label {
+
+    display: block;
+
+    color:
+        var(--sage);
+
+    font-size: 9px;
+
+    font-weight: 700;
+
+    letter-spacing: 1.2px;
+
+    margin-bottom: 3px;
+
+}
+
+
+.checkout-header h2 {
+
+    color:
+        var(--black);
+
+    font-size: 20px;
+
+    margin-top: 4px;
+
+}
+
+
+#closeCheckout {
+
+    width: 40px;
+
+    height: 40px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background:
+        var(--light-gray);
+
+    color:
+        var(--black);
+
+    font-size: 17px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+}
+
+
+#closeCheckout:hover {
+
+    background:
+        var(--crimson);
+
+    color:
+        var(--white);
+
+}
+
+
+/* =========================================
+   43. CHECKOUT FORM
+========================================= */
+
+#checkoutForm {
+
+    padding:
+        14px
+        14px
+        16px;
+
+}
+
+
+/* =========================================
+   44. FORM GROUP
+========================================= */
+
+.form-group{
+
+    margin-bottom:16px;
+
+}
+
+.form-group label{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    margin-bottom:6px;
+
+}
+
+.form-group label i{
+
+    color:var(--sage);
+
+    font-size:14px;
+
+}
+
+.form-group label span{
+
+    color:#999;
+
+    font-size:12px;
+
+}
+
+/* =========================================
+   45. FORM INPUTS
+========================================= */
+
+.form-group input,
+.form-group textarea{
+
+    width:100%;
+
+    background:#F8F5F1;
+
+    border:1px solid #DDD4CA;
+
+    border-radius:14px;
+
+    font-size:14px;
+
+    color:var(--black);
+
+    outline:none;
+
+    transition:.25s;
+
+}
+
+.form-group input {
+
+    height: 44px;
+
+    padding:
+        0
+        12px;
+
+}
+
+.form-group textarea {
+
+    min-height: 65px;
+
+    padding: 10px 12px;
+
+    resize: vertical;
+
+    line-height: 1.4;
+
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+
+    border-color:
+        var(--sage);
+
+    background:
+        var(--white);
+
+    box-shadow:
+        0 0 0 3px
+        rgba(108, 138, 77, 0.10);
+
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+
+    color:
+        #AAA;
+
+}
+
+
+/* Pick-up Details */
+
+.checkout-section{
+
+    margin-bottom:18px;
+
+}
+
+.checkout-section h3{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    margin-bottom:10px;
+
+    color:var(--crimson);
+
+    font-size:18px;
+
+}
+
+.pickup-note{
+
+    background:#FFF7EC;
+
+    border-left:4px solid var(--crimson);
+
+    padding:12px 14px;
+
+    border-radius:12px;
+
+    color:#555;
+
+    font-size:12px;
+
+    line-height:1.5;
+
+}
+
+.pickup-note i{
+
+    color:var(--crimson);
+
+    margin-right:6px;
+
+}
+
+.form-hint{
+
+    display:block;
+
+    margin-top:6px;
+
+    font-size:11px;
+
+    color:#777;
+
+    line-height:1.5;
+
+}
+/* =========================================
+   48. CHECKOUT SUMMARY
+========================================= */
+
+.checkout-summary {
+
+    padding:
+        12px;
+
+    border:
+        1px solid
+        var(--border);
+
+    border-radius: 14px;
+
+    background:
+        #FCFAF7;
+
+    margin-bottom: 16px;
+
+}
+
+
+.summary-header {
+
+    display: flex;
+
+    justify-content:
+        space-between;
+
+    align-items: center;
+
+    margin-bottom: 12px;
+
+}
+
+
+.summary-header h3 {
+
+    color:
+        var(--black);
+
+    font-size: 13px;
+
+}
+
+
+#backToCart {
+
+    border: none;
+
+    background:
+        transparent;
+
+    color:
+        var(--sage);
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+}
+
+
+#backToCart:hover {
+
+    color:
+        var(--crimson);
+
+}
+
+
+/* =========================================
+   49. CHECKOUT ITEM
+========================================= */
+
+.checkout-item {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    justify-content:
+        space-between;
+
+    gap: 10px;
+
+    padding:
+        8px
+        0;
+
+    border-bottom:
+        1px solid
+        var(--border);
+
+}
+
+
+.checkout-item:last-child {
+
+    border-bottom:
+        none;
+
+}
+
+
+.checkout-item-info {
+
+    flex: 1;
+
+}
+
+
+.checkout-item-info strong {
+
+    display: block;
+
+    color:
+        var(--black);
+
+    font-size: 11px;
+
+    margin-bottom: 2px;
+
+}
+
+
+.checkout-item-info span {
+
+    color:
+        var(--gray);
+
+    font-size: 9px;
+
+}
+
+
+.checkout-item-price {
+
+    color:
+        var(--crimson);
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    white-space: nowrap;
+
+}
+
+
+/* =========================================
+   50. SUMMARY TOTAL
+========================================= */
+
+.summary-total {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content:
+        space-between;
+
+    padding-top: 15px;
+
+}
+
+
+.summary-total span {
+
+    color:
+        var(--black);
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+}
+
+
+.summary-total strong {
+
+    color:
+        var(--crimson);
+
+    font-size: 18px;
+
+}
+
+
+/* =========================================
+   51. PLACE ORDER BUTTON
+========================================= */
+
+#placeOrderButton {
+
+    width: 100%;
+
+    min-height: 48px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background:
+        var(--crimson);
+
+    color:
+        var(--white);
+
+    padding:
+        8px
+        16px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content:
+        space-between;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    transition:
+        0.25s ease;
+
+}
+
+
+#placeOrderButton:hover {
+
+    background:
+        var(--crimson-dark);
+
+}
+
+
+#placeOrderButton strong {
+
+    font-size: 16px;
+
+}
+
+
+/* =========================================
+   52. SUCCESS MODAL
+========================================= */
+
+#successModal {
+
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 1200;
+
+    background:
+        rgba(40, 30, 25, 0.55);
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 20px;
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    transition:
+        0.3s ease;
+
+}
+
+
+#successModal.active {
+
+    opacity: 1;
+
+    visibility: visible;
+
+}
+
+
+/* =========================================
+   53. SUCCESS BOX
+========================================= */
+
+.success-box {
+
+    width: 100%;
+
+    max-width: 400px;
+
+    background:
+        var(--white);
+
+    border-radius: 26px;
+
+    padding:
+        30px
+        24px;
+
+    text-align: center;
+
+    box-shadow:
+        0 20px 60px
+        rgba(0,0,0,0.20);
+
+    transform:
+        scale(0.9);
+
+    transition:
+        0.3s ease;
+
+}
+
+
+#successModal.active
+.success-box {
+
+    transform:
+        scale(1);
+
+}
+
+
+/* =========================================
+   54. SUCCESS ICON
+========================================= */
+
+.success-icon {
+
+    width: 75px;
+
+    height: 75px;
+
+    margin:
+        0
+        auto
+        18px;
+
+    border-radius: 50%;
+
+    background:
+        var(--sage-light);
+
+    color:
+        var(--sage);
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 32px;
+
+}
+
+
+.success-label {
+
+    color:
+        var(--sage);
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    letter-spacing: 1.5px;
+
+}
+
+
+.success-box h2 {
+
+    color:
+        var(--crimson);
+
+    font-size: 28px;
+
+    margin:
+        5px
+        0
+        10px;
+
+}
+
+
+.success-box > p {
+
+    color:
+        var(--gray);
+
+    font-size: 12px;
+
+    line-height: 1.7;
+
+    margin-bottom: 20px;
+
+}
+
+
+/* =========================================
+   55. ORDER NUMBER
+========================================= */
+
+.order-number {
+
+    padding:
+        12px;
+
+    border-radius: 12px;
+
+    background:
+        var(--light-gray);
+
+    margin-bottom: 15px;
+
+}
+
+
+.order-number span {
+
+    display: block;
+
+    color:
+        var(--gray);
+
+    font-size: 10px;
+
+    margin-bottom: 3px;
+
+}
+
+
+.order-number strong {
+
+    color:
+        var(--crimson);
+
+    font-size: 17px;
+
+    letter-spacing: 1px;
+
+}
+
+
+/* =========================================
+   56. ORDER STATUS
+========================================= */
+
+.order-status {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    text-align: left;
+
+    padding:
+        13px;
+
+    border-radius: 14px;
+
+    background:
+        var(--sage-light);
+
+    margin-bottom: 20px;
+
+}
+
+
+.status-icon {
+
+    width: 40px;
+
+    height: 40px;
+
+    flex-shrink: 0;
+
+    border-radius: 11px;
+
+    background:
+        var(--white);
+
+    color:
+        var(--sage);
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+}
+
+
+.order-status div:last-child {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 3px;
+
+}
+
+
+.order-status strong {
+
+    color:
+        var(--black);
+
+    font-size: 11px;
+
+}
+
+
+.order-status span {
+
+    color:
+        var(--gray);
+
+    font-size: 9px;
+
+    line-height: 1.5;
+
+}
+
+
+/* =========================================
+   57. DONE BUTTON
+========================================= */
+
+#doneButton {
+
+    width: 100%;
+
+    height: 50px;
+
+    border: none;
+
+    border-radius: 14px;
+
+    background:
+        var(--crimson);
+
+    color:
+        var(--white);
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+}
+
+
+#doneButton:hover {
+
+    background:
+        var(--crimson-dark);
+
+}
+
+
+/* =========================================
+   58. RESPONSIVE TABLET
+========================================= */
+
+@media (min-width: 768px) {
+
+    #checkoutModal {
+
+        align-items: center;
+
+        padding: 20px;
+
+    }
+
+
+    .checkout-box {
+
+        max-height: 90vh;
+
+        border-radius: 26px;
+
+        transform:
+            translateY(30px);
+
+        opacity: 0;
+
+        transition:
+            transform 0.3s ease,
+            opacity 0.3s ease;
+
+    }
+
+
+    #checkoutModal.active
+    .checkout-box {
+
+        transform:
+            translateY(0);
+
+        opacity: 1;
+
+    }
+
+
+    #cartDrawer {
+
+        height: 80vh;
+
+        border-radius:
+            26px
+            26px
+            0
+            0;
+
+    }
+
+
+    #cartButton {
+
+        right: 30px;
+
+        bottom: 25px;
+
+    }
+
+}
+
+
+/* =========================================
+   59. SMALL PHONE
+========================================= */
+
+@media (max-width: 360px) {
+
+    .food-content {
+
+        padding: 16px;
+
+    }
+
+
+    .food-title h3 {
+
+        font-size: 18px;
+
+    }
+
+
+    .price {
+
+        font-size: 18px;
+
+    }
+
+
+    #cartButton {
+
+        right: 12px;
+
+        bottom: 15px;
+
+        min-width: 140px;
+
+    }
+
+
+    .checkout-header,
+    #checkoutForm {
+
+        padding-left: 16px;
+
+        padding-right: 16px;
+
+    }
+
+ 
+
+}
+
+/* ==================================================
+   CONFIRM ORDER MODAL
+================================================== */
+
+#confirmModal {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.45);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+    box-sizing: border-box;
+
+    z-index: 5000;
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    transition: opacity 0.3s ease,
+                visibility 0.3s ease;
+}
+
+#confirmModal.active {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+
+/* CONFIRM BOX */
+
+#confirmModal .confirm-box {
+    width: 100%;
+    max-width: 360px;
+
+    background: #ffffff;
+
+    border-radius: 24px;
+
+    padding: 28px 24px;
+
+    text-align: center;
+
+    box-sizing: border-box;
+
+    animation: confirmPopup 0.25s ease;
+}
+
+
+/* ICON */
+
+#confirmModal .confirm-icon {
+    width: 70px;
+    height: 70px;
+
+    margin: 0 auto;
+
+    border-radius: 50%;
+
+    background: #F5F7EF;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: var(--crimson);
+
+    font-size: 28px;
+}
+
+
+/* TITLE */
+
+#confirmModal .confirm-box h2 {
+    margin-top: 18px;
+    margin-bottom: 0;
+
+    font-size: 26px;
+}
+
+
+/* DESCRIPTION */
+
+#confirmModal .confirm-box p {
+    margin: 12px 0 20px;
+
+    color: #777;
+
+    font-size: 14px;
+
+    line-height: 1.6;
+}
+
+
+/* PICK-UP REMINDER */
+
+#confirmModal .confirm-reminder {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 12px;
+
+    background: #FFF7EC;
+
+    border-radius: 16px;
+
+    padding: 15px;
+
+    text-align: left;
+}
+
+#confirmModal .confirm-reminder > i {
+    color: var(--crimson);
+
+    font-size: 20px;
+
+    margin-top: 2px;
+}
+
+#confirmModal .confirm-reminder strong {
+    display: block;
+
+    margin-bottom: 4px;
+}
+
+#confirmModal .confirm-reminder span {
+    display: block;
+
+    font-size: 13px;
+
+    color: #666;
+
+    line-height: 1.5;
+}
+
+
+/* BUTTON CONTAINER */
+
+#confirmModal .confirm-buttons {
+    display: flex;
+
+    gap: 10px;
+
+    margin-top: 24px;
+}
+
+
+/* BUTTONS */
+
+#confirmModal .confirm-buttons button {
+    flex: 1;
+
+    height: 48px;
+
+    border: none;
+
+    border-radius: 14px;
+
+    font-weight: 600;
+
+    font-size: 14px;
+
+    cursor: pointer;
+}
+
+
+/* CANCEL */
+
+#confirmModal #cancelConfirm {
+    background: #EFEAE4;
+
+    color: #444;
+}
+
+
+/* CONFIRM */
+
+#confirmModal #confirmOrder {
+    background: var(--crimson);
+
+    color: #ffffff;
+}
+
+
+/* HOVER */
+
+#confirmModal #confirmOrder:hover {
+    background: var(--crimson-dark);
+}
+
+
+/* ANIMATION */
+
+@keyframes confirmPopup {
+
+    from {
+        transform: scale(0.9);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+
+}
+
